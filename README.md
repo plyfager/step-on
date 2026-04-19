@@ -1,5 +1,8 @@
 # 走自己的目标，用 step-on
 
+> **作者** · [@plyfager](https://github.com/plyfager)｜Solo 独立开发｜2026-04 至今持续迭代
+> MIT 开源。个人使用完全自由；要融进商业产品前，[开个 issue](https://github.com/plyfager/step-on/issues) 先和我打声招呼。
+
 你有一件想做成的事——减脂、学吉他、考研、写完论文——但总是没进度、看不见动静、做着做着就停了。
 
 step-on 做两件事：
