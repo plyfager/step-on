@@ -129,6 +129,8 @@ For every iteration:
    - "Write 150 English words describing your last weekend; paste here."
    - "Run `python train.py --toy` and paste the final loss + first 5 log lines."
    - "Answer these 3 questions about the paper you read: ..."
+
+   **Prefer native artifact over text transcription** when the artifact already carries the verifiable info. 训记/keep/healthkit app 截图 > "请把训练内容打字回来"; 闹钟截图 + 手机屏幕时间截图 > "描述一下昨晚几点睡"; 录屏 > "把运行输出贴出来"; 链接 > "总结一下帖子内容". Transcribing what's already in an image is pure friction and drives dropoff — ask for typed text only when no artifact exists or key info (e.g. subjective feel, context) genuinely isn't captured. When mixing: "APP 截图 + 一行感受" beats "完整文字记录".
 2. **Wait.** User goes and does.
 3. **Verify** when user returns:
    - Artifact: inspect (Read the file, view image, transcribe if tool available, ask for a description if not). Judge against the verification criterion.
